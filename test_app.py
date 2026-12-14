@@ -7,4 +7,3 @@ def test_addition():
 
 def test_subtraction():
     assert subtract(20, 10) == 10
-
